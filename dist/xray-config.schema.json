@@ -1,0 +1,192 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/YolineWu/xray-config-schema/main/dist/xray-config.schema.json",
+  "title": "Xray-core Configuration",
+  "description": "JSON Schema for Xray-core configuration files.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "format": "uri-reference",
+      "description": "JSON Schema URI or relative path for editor validation and autocomplete."
+    },
+    "env": {
+      "$ref": "#/definitions/env"
+    },
+    "log": {
+      "$ref": "#/definitions/log"
+    },
+    "api": {
+      "$ref": "#/definitions/api"
+    },
+    "dns": {
+      "$ref": "#/definitions/dns"
+    },
+    "routing": {
+      "$ref": "#/definitions/routing"
+    },
+    "policy": {
+      "$ref": "#/definitions/policy"
+    },
+    "inbounds": {
+      "$ref": "#/definitions/inbounds"
+    },
+    "outbounds": {
+      "$ref": "#/definitions/outbounds"
+    },
+    "transport": {
+      "$ref": "#/definitions/transport"
+    },
+    "stats": {
+      "$ref": "#/definitions/stats"
+    },
+    "reverse": {
+      "$ref": "#/definitions/reverse"
+    },
+    "fakedns": {
+      "$ref": "#/definitions/fakedns"
+    },
+    "fakeDns": {
+      "$ref": "#/definitions/fakedns"
+    },
+    "metrics": {
+      "$ref": "#/definitions/metrics"
+    },
+    "observatory": {
+      "$ref": "#/definitions/observatory"
+    },
+    "burstObservatory": {
+      "$ref": "#/definitions/burst-observatory"
+    },
+    "geodata": {
+      "$ref": "#/definitions/geodata"
+    },
+    "version": {
+      "$ref": "#/definitions/version"
+    }
+  },
+  "definitions": {
+    "api": {
+      "title": "Xray API Configuration",
+      "description": "gRPC management API configuration for Xray-core (placeholder schema; see https://xtls.github.io/config/api.html).",
+      "type": "object",
+      "additionalProperties": true
+    },
+    "burst-observatory": {
+      "title": "Xray Burst Observatory Configuration",
+      "description": "Burst outbound connectivity probing configuration for Xray-core (placeholder schema; see https://xtls.github.io/config/observatory.html).",
+      "type": "object",
+      "additionalProperties": true
+    },
+    "dns": {
+      "title": "Xray DNS Configuration",
+      "description": "Built-in DNS server configuration for Xray-core (placeholder schema; see https://xtls.github.io/config/dns.html).",
+      "type": "object",
+      "additionalProperties": true
+    },
+    "env": {
+      "title": "Xray Environment Configuration",
+      "description": "Environment variables set before Xray-core parses the rest of the configuration (placeholder schema; see Xray-core env config documentation).",
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "fakedns": {
+      "title": "Xray FakeDNS Configuration",
+      "description": "FakeDNS IP pool configuration (single object or array of pools) for Xray-core (placeholder schema; see https://xtls.github.io/config/fakedns.html).",
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": true
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        }
+      ]
+    },
+    "geodata": {
+      "title": "Xray Geodata Configuration",
+      "description": "Scheduled automatic download and hot-reload configuration for geoip.dat and geosite.dat (placeholder schema; see https://xtls.github.io/config/geodata.html).",
+      "type": "object",
+      "additionalProperties": true
+    },
+    "inbounds": {
+      "title": "Xray Inbounds Configuration",
+      "description": "Array of inbound proxy configurations for Xray-core (placeholder schema; see https://xtls.github.io/config/inbound.html).",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    "log": {
+      "title": "Xray Log Configuration",
+      "description": "Access and error logging configuration for Xray-core (placeholder schema; see https://xtls.github.io/config/log.html).",
+      "type": "object",
+      "additionalProperties": true
+    },
+    "metrics": {
+      "title": "Xray Metrics Configuration",
+      "description": "Prometheus metrics exporter configuration for Xray-core (placeholder schema; see https://xtls.github.io/config/metrics.html).",
+      "type": "object",
+      "additionalProperties": true
+    },
+    "observatory": {
+      "title": "Xray Observatory Configuration",
+      "description": "Background outbound health and latency observatory configuration for Xray-core (placeholder schema; see https://xtls.github.io/config/observatory.html).",
+      "type": "object",
+      "additionalProperties": true
+    },
+    "outbounds": {
+      "title": "Xray Outbounds Configuration",
+      "description": "Array of outbound proxy configurations for Xray-core (placeholder schema; see https://xtls.github.io/config/outbound.html).",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    "policy": {
+      "title": "Xray Policy Configuration",
+      "description": "Local system and user-level policy configuration for Xray-core (placeholder schema; see https://xtls.github.io/config/policy.html).",
+      "type": "object",
+      "additionalProperties": true
+    },
+    "reverse": {
+      "title": "Xray Reverse Proxy Configuration",
+      "description": "Reverse proxy bridges and portals configuration for Xray-core (placeholder schema; see https://xtls.github.io/config/reverse.html).",
+      "type": "object",
+      "additionalProperties": true
+    },
+    "routing": {
+      "title": "Xray Routing Configuration",
+      "description": "Traffic routing rules and balancers configuration for Xray-core (placeholder schema; see https://xtls.github.io/config/routing.html).",
+      "type": "object",
+      "additionalProperties": true
+    },
+    "stats": {
+      "title": "Xray Stats Configuration",
+      "description": "Traffic statistics configuration for Xray-core; presence enables statistics collection (placeholder schema; see https://xtls.github.io/config/stats.html).",
+      "type": "object",
+      "additionalProperties": true
+    },
+    "transport": {
+      "title": "Xray Transport Configuration",
+      "description": "Global transport configuration (deprecated in modern Xray-core in favor of per-inbound/outbound streamSettings; placeholder schema).",
+      "type": "object",
+      "additionalProperties": true
+    },
+    "version": {
+      "title": "Xray Version Constraints Configuration",
+      "description": "Minimum and maximum Xray-core version constraints for the configuration file (placeholder schema; see Xray-core version config documentation).",
+      "type": "object",
+      "additionalProperties": true
+    }
+  }
+}

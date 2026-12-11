@@ -1,0 +1,8 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/YolineWu/xray-config-schema/main/schemas/modules/version.schema.json",
+  "title": "Xray Version Constraints Configuration",
+  "description": "Minimum and maximum Xray-core version constraints for the configuration file (placeholder schema; see Xray-core version config documentation).",
+  "type": "object",
+  "additionalProperties": true
+}

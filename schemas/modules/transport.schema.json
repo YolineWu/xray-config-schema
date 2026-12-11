@@ -1,0 +1,8 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/YolineWu/xray-config-schema/main/schemas/modules/transport.schema.json",
+  "title": "Xray Transport Configuration",
+  "description": "Global transport configuration (deprecated in modern Xray-core in favor of per-inbound/outbound streamSettings; placeholder schema).",
+  "type": "object",
+  "additionalProperties": true
+}

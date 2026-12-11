@@ -1,0 +1,8 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/YolineWu/xray-config-schema/main/schemas/modules/stats.schema.json",
+  "title": "Xray Stats Configuration",
+  "description": "Traffic statistics configuration for Xray-core; presence enables statistics collection (placeholder schema; see https://xtls.github.io/config/stats.html).",
+  "type": "object",
+  "additionalProperties": true
+}

@@ -1,0 +1,69 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/YolineWu/xray-config-schema/main/schemas/xray-config.schema.json",
+  "title": "Xray-core Configuration",
+  "description": "JSON Schema for Xray-core configuration files.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "format": "uri-reference",
+      "description": "JSON Schema URI or relative path for editor validation and autocomplete."
+    },
+    "env": {
+      "$ref": "./modules/env.schema.json"
+    },
+    "log": {
+      "$ref": "./modules/log.schema.json"
+    },
+    "api": {
+      "$ref": "./modules/api.schema.json"
+    },
+    "dns": {
+      "$ref": "./modules/dns.schema.json"
+    },
+    "routing": {
+      "$ref": "./modules/routing.schema.json"
+    },
+    "policy": {
+      "$ref": "./modules/policy.schema.json"
+    },
+    "inbounds": {
+      "$ref": "./modules/inbounds.schema.json"
+    },
+    "outbounds": {
+      "$ref": "./modules/outbounds.schema.json"
+    },
+    "transport": {
+      "$ref": "./modules/transport.schema.json"
+    },
+    "stats": {
+      "$ref": "./modules/stats.schema.json"
+    },
+    "reverse": {
+      "$ref": "./modules/reverse.schema.json"
+    },
+    "fakedns": {
+      "$ref": "./modules/fakedns.schema.json"
+    },
+    "fakeDns": {
+      "$ref": "./modules/fakedns.schema.json"
+    },
+    "metrics": {
+      "$ref": "./modules/metrics.schema.json"
+    },
+    "observatory": {
+      "$ref": "./modules/observatory.schema.json"
+    },
+    "burstObservatory": {
+      "$ref": "./modules/burst-observatory.schema.json"
+    },
+    "geodata": {
+      "$ref": "./modules/geodata.schema.json"
+    },
+    "version": {
+      "$ref": "./modules/version.schema.json"
+    }
+  }
+}

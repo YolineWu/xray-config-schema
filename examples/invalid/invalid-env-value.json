@@ -1,0 +1,6 @@
+{
+  "$schema": "../../dist/xray-config.schema.json",
+  "env": {
+    "XRAY_TEST_FLAG": 123
+  }
+}

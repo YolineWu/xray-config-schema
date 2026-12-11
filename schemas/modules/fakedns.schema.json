@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/YolineWu/xray-config-schema/main/schemas/modules/fakedns.schema.json",
+  "title": "Xray FakeDNS Configuration",
+  "description": "FakeDNS IP pool configuration (single object or array of pools) for Xray-core (placeholder schema; see https://xtls.github.io/config/fakedns.html).",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": true
+    },
+    {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    }
+  ]
+}

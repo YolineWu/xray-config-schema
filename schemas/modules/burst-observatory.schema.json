@@ -1,0 +1,8 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/YolineWu/xray-config-schema/main/schemas/modules/burst-observatory.schema.json",
+  "title": "Xray Burst Observatory Configuration",
+  "description": "Burst outbound connectivity probing configuration for Xray-core (placeholder schema; see https://xtls.github.io/config/observatory.html).",
+  "type": "object",
+  "additionalProperties": true
+}

@@ -1,0 +1,4 @@
+{
+  "$schema": "../../dist/xray-config.schema.json",
+  "inbounds": {}
+}

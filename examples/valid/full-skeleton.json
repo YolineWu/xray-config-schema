@@ -1,0 +1,26 @@
+{
+  "$schema": "../../dist/xray-config.schema.json",
+  "env": {
+    "XRAY_VMESS_AEAD_FORCED": "true"
+  },
+  "log": {
+    "loglevel": "warning"
+  },
+  "api": {},
+  "dns": {},
+  "routing": {},
+  "policy": {},
+  "inbounds": [],
+  "outbounds": [],
+  "stats": {},
+  "reverse": {},
+  "fakedns": {
+    "ipPool": "198.18.0.0/16",
+    "poolSize": 65535
+  },
+  "metrics": {},
+  "observatory": {},
+  "burstObservatory": {},
+  "geodata": {},
+  "version": {}
+}

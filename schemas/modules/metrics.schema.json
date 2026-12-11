@@ -1,0 +1,8 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://raw.githubusercontent.com/YolineWu/xray-config-schema/main/schemas/modules/metrics.schema.json",
+  "title": "Xray Metrics Configuration",
+  "description": "Prometheus metrics exporter configuration for Xray-core (placeholder schema; see https://xtls.github.io/config/metrics.html).",
+  "type": "object",
+  "additionalProperties": true
+}
